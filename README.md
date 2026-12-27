@@ -14,7 +14,7 @@ You already have an idea. Now let’s turn it into a plan another developer can 
 | Date | Deliverable |
 | --- | --- |
 | Today | Your planning board for approval |
-| End of Sprint 1 | Your working app. Our target is **Wednesday, 6 January 2027**. Confirm the date with your instructors. |
+| Jan 6 | Your completed project 1. |
 
 ## What your board might look like
 
