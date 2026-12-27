@@ -47,7 +47,7 @@ If your project is private, open the **…** menu at the top right of your board
 
 ## 3. Submit your board
 
-Copy the URL from your browser. Submit that one URL **[here](https://docs.google.com/spreadsheets/d/1MwBzn8pWjm6rORGzu4bbrapN7NonBupGMc2_eFD3HWM/edit?usp=sharing)**
+Copy the URL from your browser. Submit that one URL **[here](https://docs.google.com/spreadsheets/d/1MwBzn8pWjm6rORGzu4bbrapN7NonBupGMc2_eFD3HWM/edit?usp=sharing)** (make sure you're on the blue UNIT 2 tab)
 
 
 ## Set Up Your Project Repository
