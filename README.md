@@ -5,7 +5,7 @@
 
 ## About
 
-You already have an idea. Now let’s turn it into a plan another developer can follow.
+You already have an idea. Now let’s turn it into a plan any developer can follow.
 
 <!-- **Submit one GitHub Projects board link for approval.** We should be able to open your board and find your user stories, your ERD and four wireframes. -->
 
