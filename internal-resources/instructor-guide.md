@@ -1,5 +1,16 @@
 <!-- Instructor: Keep this page out of the student navigation.
 
+        {
+          "friendlyName": "Plan Your Relationships",
+          "dirName": "relationships",
+          "type": "Content",
+          "skill": "Decide what connects and how many",
+          "learningObjective": "Explain how two schemas are connected and choose a field to store that connection.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+
 Before class
 - Confirm the final app deadline in the main README and both Canvas landing pages. Wednesday, 6 January 2027 is a planning target. It is separate from the board approval checkpoint.
 - Give students the submission location and GitHub usernames for reviewers. A private project and a private issue repository have separate access settings.

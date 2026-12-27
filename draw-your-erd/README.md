@@ -3,16 +3,43 @@
   <span class="subhead">Draw Your ERD</span>
 </h1>
 
-**Your task** — Draw your ERD in [draw.io](https://app.diagrams.net/) and put the image on your board.
+**Your task** — Use **Sections 3, 4 and 5** to draw your ERD in [draw.io](https://app.diagrams.net/) and put the image on your board.
 
-## 1. Create a blank diagram
+## 1. Start with ownership
+
+An **Entity Relationship Diagram (ERD)** is a picture of the data your app stores and how it connects. A developer should be able to see how each "thing" or "entity" in your database is related to another. It’s easier to fix a missing connection now than to rewrite a working page later.
+
+Who can edit what?  Is it important for a user to be able to view the items they created?  Will there be items in your databse that anyone can edit?
+
+A good ERD will easily answer these questions for anyone looking at it.
+
+<!-- Fatima lists an apartment in Seef. Sara saves it to her favorites. Both users are connected to the same listing.
+
+**Should Sara see the Edit button?** Which field tells us?
+
+Instructor: Pause here. Ask what could go wrong if our only line said “User has Listing”. -->
+
+## 2. Find your boxes
+
+Look at your fields in Sections 3 and 4. Give each group a **singular name**.
+
+| `men-project-planning` | Future ERD box | What one document represents |
+| --- | --- | --- |
+| User schema | `User` | One account |
+| First additional schema | `Listing` | One property advertisement |
+| Second additional schema | `Question` | One question on a listing |
+
+An embedded schema gets a box too. Label it **embedded** so another developer knows where it lives.
+
+
+## 3. Create a blank diagram
 
 1. Open **draw.io**. Choose **Device** if it asks where to save.
 2. Select **Create New Diagram**. If you see an empty canvas, you’re ready.
 3. Choose **Blank Diagram**, name it after your app and click **Create**.
 4. Save the editable `.drawio` file on your computer.
 
-## 2. Add a box for each schema
+## 4. Add a box for each schema
 
 1. Drag a **rectangle** from **General** onto the canvas.
 2. Double-click inside it. Type the schema name first.
@@ -37,7 +64,7 @@ Mongoose adds `_id` by default, even for embedded questions. Include it in your 
 | An array of references | `favoritedByUsers — [ObjectId] → User` |
 | An array of embedded documents | `questions — [Question]` |
 
-## 3. Connect two boxes
+## 5. Connect two boxes
 
 Start with **one** relationship. For Open House, we’ll connect `User` to `Listing`.
 
@@ -47,7 +74,7 @@ Start with **one** relationship. For Open House, we’ll connect `User` to `List
 
 > 💡 Move one box a little. Both ends of the line should stay attached.
 
-## 4. Choose the ends of your line
+## 6. Choose the ends of your line
 
 The **crow’s foot** is the end with three branches. It means **many**. A circle means **zero is allowed**.
 
@@ -78,7 +105,7 @@ The **crow’s foot** is the end with three branches. It means **many**. A circl
 
 If you drew the line from Listing to User, swap the two choices. The end beside **Listing** should still have the crow’s foot.
 
-## 5. Make the symbols bigger
+## 7. Make the symbols bigger
 
 - In the **Size** row, try **15 pt** for **both** ends. Press **Enter** after each change.
 - Still hard to see? Try **20 pt** and increase the **line width** to **2 pt**.
@@ -96,7 +123,7 @@ If you drew the line from Listing to User, swap the two choices. The end beside 
 
 <!-- Instructor: Optional live demo. Start with the default size and enlarge both symbols while students watch. -->
 
-## 6. Finish your own diagram
+## 8. Finish your own diagram
 
 Repeat for **every relationship**. Give each line a verb.
 
@@ -113,7 +140,7 @@ Open House needs two separate lines between `User` and `Listing`. For the second
 
 > **Developer check** — Show someone only your ERD. Ask them to explain what the app stores and how two boxes connect. If they have to guess, improve the labels. Working alone? Read each line backwards.
 
-## 7. Put the image directly on your board
+## 9. Put the image directly on your board
 
 Save your work. Click an empty part of the canvas to hide selection handles. Zoom until the full diagram fills your screen.
 
@@ -129,5 +156,3 @@ Save your work. Click an empty part of the canvas to hide selection handles. Zoo
 5. Click **Create**. Reopen the card and check that you can see the diagram and read the fields.
 
 If the card appears in **Todo**, drag it to **Done**. If pasting fails, save the screenshot as a PNG and drag the file into the description.
-
-**[Next → Sketch your wireframes](../wireframes/README.md)**

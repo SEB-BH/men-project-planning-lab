@@ -39,16 +39,7 @@
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 15
         },
-        {
-          "friendlyName": "Plan Your Relationships",
-          "dirName": "relationships",
-          "type": "Content",
-          "skill": "Decide what connects and how many",
-          "learningObjective": "Explain how two schemas are connected and choose a field to store that connection.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 10
-        },
+
         {
           "friendlyName": "Draw Your ERD",
           "dirName": "draw-your-erd",
@@ -128,16 +119,7 @@
           "videoLengthInMinutes": 0,
           "estimatedDeliveryTimeInMinutes": 15
         },
-        {
-          "friendlyName": "Plan Your Relationships",
-          "dirName": "relationships",
-          "type": "Content",
-          "skill": "Decide what connects and how many",
-          "learningObjective": "Explain how two schemas are connected and choose a field to store that connection.",
-          "videoUrl": "",
-          "videoLengthInMinutes": 0,
-          "estimatedDeliveryTimeInMinutes": 10
-        },
+
         {
           "friendlyName": "Draw Your ERD",
           "dirName": "draw-your-erd",

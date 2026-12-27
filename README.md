@@ -28,7 +28,7 @@ Open a story to read the user's goal. Open a planning card to see its image. The
 | --- | --- |
 | [Set up your board](./setup/README.md) | Start Sprint 1 | 
 | [Write user stories](./user-stories/README.md) | Decide what to build first | 
-| [Plan your relationships](./relationships/README.md) | Use your homework to decide what connects | 
+<!-- | [Plan your relationships](./relationships/README.md) | Use your homework to decide what connects |  -->
 | [Draw your ERD](./draw-your-erd/README.md) | Use draw.io and add your diagram to GitHub | 
 | [Sketch four wireframes](./wireframes/README.md) | Use Excalidraw and add four images | 
 | [Submit for approval](./submit/README.md) | Check your board and share one link | 

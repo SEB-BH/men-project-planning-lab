@@ -5,13 +5,15 @@
 
 **Your task** — Use **Sections 3, 4 and 5** to decide what each line in your diagram means.
 
-## 1. Start with a problem
+## 1. Start with ownership
 
-Fatima lists an apartment in Seef. Sara saves it to her favorites. Both users are connected to the same listing.
+Who can edit what?  Is it important for a user to be able to view the items they created?  Will there be items in your databse that anyone can edit?
+
+<!-- Fatima lists an apartment in Seef. Sara saves it to her favorites. Both users are connected to the same listing.
 
 **Should Sara see the Edit button?** Which field tells us?
 
-<!-- Instructor: Pause here. Ask what could go wrong if our only line said “User has Listing”. -->
+Instructor: Pause here. Ask what could go wrong if our only line said “User has Listing”. -->
 
 An **Entity Relationship Diagram (ERD)** is a picture of the data your app stores and how it connects. A developer should be able to see how we track ownership and favorites. It’s easier to fix a missing connection now than to rewrite a working page later.
 
@@ -19,21 +21,21 @@ An **Entity Relationship Diagram (ERD)** is a picture of the data your app store
 
 Look at your fields in Sections 3 and 4. Give each group a **singular name**.
 
-| Homework | ERD box | What one example represents |
+| `men-project-planning` | Future ERD box | What one document represents |
 | --- | --- | --- |
 | User schema | `User` | One account |
 | First additional schema | `Listing` | One property advertisement |
 | Second additional schema | `Question` | One question on a listing |
 
-An embedded schema gets a box too. Label it **embedded in Listing** so another developer knows where it lives.
+An embedded schema gets a box too. Label it **embedded** so another developer knows where it lives.
 
 ## 3. Test one relationship
 
-Look at the sentences in Section 5. Pick one verb, such as **owns**.
+<!-- Look at the sentences in Section 5. Pick one verb, such as **owns**.
 
 Imagine Fatima adds a second listing. Where do we put her ID?
 
-![Fatima has ID U1. Two different listings in Seef and Riffa each store U1 as their owner.](../assets/owner-cards.png)
+![Fatima has ID U1. Two different listings in Seef and Riffa each store U1 as their owner.](../assets/owner-cards.png) -->
 
 - Start with **one user**. How many listings can they own? **Zero or many.**
 - Start with **one listing**. How many owners can it have in our app? **Exactly one.**
