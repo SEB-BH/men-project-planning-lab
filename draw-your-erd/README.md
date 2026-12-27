@@ -5,6 +5,8 @@
 
 **Your task** — Use **Sections 3, 4 and 5** to draw your ERD in [draw.io](https://app.diagrams.net/) and put the image on your board.
 
+![example-schema](./assets/example-schema.png)
+
 ## 1. Start with ownership
 
 An **Entity Relationship Diagram (ERD)** is a picture of the data your app stores and how it connects. A developer should be able to see how each "thing" or "entity" in your database is related to another. It’s easier to fix a missing connection now than to rewrite a working page later.
@@ -34,37 +36,40 @@ An embedded schema gets a box too. Label it **embedded** so another developer kn
 
 ## 3. Create a blank diagram
 
-1. Open **draw.io**. Choose **Device** if it asks where to save.
+
+1. Open **[draw.io](https://app.diagrams.net/)**. Choose **Device** if it asks where to save.
 2. Select **Create New Diagram**. If you see an empty canvas, you’re ready.
 3. Choose **Blank Diagram**, name it after your app and click **Create**.
 4. Save the editable `.drawio` file on your computer.
 
 ## 4. Add a box for each schema
 
-1. Drag a **rectangle** from **General** onto the canvas.
+1. Drag a **List** from **General** onto the canvas.
 2. Double-click inside it. Type the schema name first.
-3. Press **Shift + Enter** for each new line. Add each field and its type.
-4. Click outside the box. Drag a corner to make it bigger.
-5. Repeat for your remaining schemas. Leave room for lines.
+3. Click outside the box. Drag a corner to make it bigger.
+4. Drag a **List Item** for each new line. Add each field and its type.
+5. Repeat for your remaining schemas.
 
 Here’s what we would type for our first box.
 
 ```text
 User
-_id — ObjectId
-username — String
-password — String (hash)
+------
+username : String
+password : String
 ```
 
-Mongoose adds `_id` by default, even for embedded questions. Include it in your boxes.
+Mongoose adds `_id` by default, even for embedded questions. No need to include it in your boxes.
 
-| To show… | Write… |
+<!-- | To show… | Write… |
 | --- | --- |
 | One reference | `owner — ObjectId → User` |
 | An array of references | `favoritedByUsers — [ObjectId] → User` |
-| An array of embedded documents | `questions — [Question]` |
+| An array of embedded documents | `questions — [Question]` | -->
 
 ## 5. Connect two boxes
+
+![make-connection](./assets/make-connection.gif)
 
 Start with **one** relationship. For Open House, we’ll connect `User` to `Listing`.
 
@@ -76,38 +81,42 @@ Start with **one** relationship. For Open House, we’ll connect `User` to `List
 
 ## 6. Choose the ends of your line
 
-The **crow’s foot** is the end with three branches. It means **many**. A circle means **zero is allowed**.
+![add-crows-foot](./assets/add-crows-foot.gif)
 
-![Two vertical bars mean exactly one. A circle and a three-pronged crow’s foot mean zero or many.](../assets/crow-foot-key.png)
+The **crow’s foot** is the end with three branches. It means **many**.
+
+<!-- ![A bar mean exactly one. A three-pronged crow’s foot mean zero or many.](../assets/crow-foot-key.png) -->
 
 **Start at one box. Read the symbol beside the other box.**
 
-<details>
+<!-- <details>
 <summary>What if my app has a different rule?</summary>
 
 <ul>
 <li><strong>Zero or one</strong> — Choose a circle and a bar.</li>
 <li><strong>One or many</strong> — Choose a bar and a crow’s foot. Use this only when at least one is required.</li>
 </ul>
-</details>
+</details> -->
 
 | Start with one… | Ask… | Put this symbol beside… |
 | --- | --- | --- |
-| User | How many listings can they own? | **Listing** gets a circle and crow’s foot. |
-| Listing | How many users own it? | **User** gets two bars. |
+| User | How many listings can they own? MANY| **Listing** gets a crow’s foot. |
+| Listing | How many users own it? ONE | **User** gets a single line. |
 
 1. Click the **line**. Open **Style → Line** on the right.
 2. Find the two arrow menus above **Size**. Scroll near the bottom of each list.
 3. For **Line Start** (User), choose **two bars**.
 4. For **Line End** (Listing), choose **a circle and crow’s foot**.
+5. In the **Size** row, try **15 pt** for **both** ends. Press **Enter** after each change.
 
-![Guide to the two arrow menus and Size boxes. A line drawn from User to Listing starts with two bars and ends with a circle and crow’s foot.](../assets/arrow-controls.png)
+<!-- ![Guide to the two arrow menus and Size boxes. A line drawn from User to Listing starts with two bars and ends with a circle and crow’s foot.](../assets/arrow-controls.png)
 
-If you drew the line from Listing to User, swap the two choices. The end beside **Listing** should still have the crow’s foot.
-
+If you drew the line from Listing to User, swap the two choices. The end beside **Listing** should still have the crow’s foot. -->
+<!-- 
 ## 7. Make the symbols bigger
 
-- In the **Size** row, try **15 pt** for **both** ends. Press **Enter** after each change.
+
+
 - Still hard to see? Try **20 pt** and increase the **line width** to **2 pt**.
 - Leave **Offset** or **Spacing** alone. It changes the gap beside the box.
 
@@ -121,38 +130,39 @@ If you drew the line from Listing to User, swap the two choices. The end beside 
 <p>Missing the panel? Open <strong>View → Format Panel</strong> or click the format panel icon on the right of the toolbar. Select the line again.</p>
 </details>
 
-<!-- Instructor: Optional live demo. Start with the default size and enlarge both symbols while students watch. -->
+Instructor: Optional live demo. Start with the default size and enlarge both symbols while students watch. -->
 
-## 8. Finish your own diagram
+## 7. Finish your own diagram
 
-Repeat for **every relationship**. Give each line a verb.
+Repeat for **every relationship**. 
 
 Open House needs two separate lines between `User` and `Listing`. For the second line, drag from a small connection point on one box to a different point on the other. This keeps the lines apart.
 
-![Complete Open House ERD showing the owner, favorites, question author and embedded questions with field names, types and crow’s feet](../assets/open-house-erd.png)
+![Complete Open House ERD showing the owner, favorites, question author and embedded questions with field names, types and crow’s feet](./assets/example-schema.png)
 
 | Line | Read it in both directions |
 | --- | --- |
-| **owns** | A user can own zero or many listings. Each listing has one owner. |
+| **owner** | A user can own zero or many listings. Each listing has one owner. |
 | **favorites** | A user can save zero or many listings. A listing can be saved by zero or many users. |
 | **asks** | A user can ask zero or many questions. Each question has one author. |
 | **contains** | A listing can contain zero or many questions. Each question lives in one listing. |
 
-> **Developer check** — Show someone only your ERD. Ask them to explain what the app stores and how two boxes connect. If they have to guess, improve the labels. Working alone? Read each line backwards.
+<!-- > **Developer check** — Show someone only your ERD. Ask them to explain what the app stores and how two boxes connect. If they have to guess, improve the labels. Working alone? Read each line backwards. -->
 
 ## 9. Put the image directly on your board
 
-Save your work. Click an empty part of the canvas to hide selection handles. Zoom until the full diagram fills your screen.
+Save your work. Screenshot your ERD and add it to your GitHub Project board.
 
-| Computer | Copy part of your screen | Paste |
+<!-- Click an empty part of the canvas to hide selection handles. Zoom until the full diagram fills your screen. -->
+
+| Computer | Screenshot Command |
 | --- | --- | --- |
-| Windows | **Windows + Shift + S** | **Ctrl + V** |
-| Mac | **Control + Shift + Command + 4** | **Command + V** |
+| Windows | **Windows + Shift + S** |
+| Mac | **Control + Shift + Command + 4** |
 
-1. Use the shortcut and drag around **just your ERD**.
-2. In **Done**, click **+ → Create new issue**. Choose your brainstorming repository.
-3. Title it `Plan • ERD`.
-4. Click in the **description** and paste. Wait until the upload finishes.
-5. Click **Create**. Reopen the card and check that you can see the diagram and read the fields.
+1. In the **Done** column of your Project Board, click **+ → Create new issue**. Choose your brainstorming repository.
+2. Title it `Plan - ERD`.
+3. Click the card to open the **description** and paste or drag your screenshot here. Wait until the upload finishes.
+4. Click **Create**. Reopen the card and check that you can see the diagram and read the fields.
 
 If the card appears in **Todo**, drag it to **Done**. If pasting fails, save the screenshot as a PNG and drag the file into the description.
