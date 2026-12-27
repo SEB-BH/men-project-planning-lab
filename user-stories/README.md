@@ -18,7 +18,7 @@ In Section 9, you already wrote three stories. Start with one you still plan to 
 1. Click the **+** in the top-right corner of the **Todo** column.
 2. A text box will appear at the bottom of your screen.
 
-![Add an item](../assets/github-item-box.png)
+![Add an item](./assets/github-item-box.png)
 
 3. Start typing a short title for your user story.
 
@@ -26,7 +26,7 @@ In Section 9, you already wrote three stories. Start with one you still plan to 
 
 4. A menu will appear. Click **Create a draft**.
 
-![Create a draft](../assets/github-item-menu.png)
+![Create a draft](./assets/github-item-menu.png)
 
 > ⚠️ Make sure you select **Create a draft**, the second option in the menu.
 
