@@ -36,6 +36,6 @@ Open a story to read the user's goal. Open a planning card to see its image. The
 
 Use **your project** for each step. Open House is our example.
 
-## References
+<!-- ## References
 
-📖 [Tool guides and editable Open House examples](./references/README.md)
+📖 [Tool guides and editable Open House examples](./references/README.md) -->
