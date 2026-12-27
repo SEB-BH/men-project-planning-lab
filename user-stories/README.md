@@ -11,19 +11,37 @@ In Section 9, you already wrote three stories. Start with one you still plan to 
 
 > As a **[type of user]**, I want to **[action]** so that **[benefit]**.
 
-Give the card a short title. Put the full story in the description.
-
-![Example card for creating a listing with a short title, a user story and one check](../assets/story-card.png)
-
-**Optional** — Add one way to check that the story works, as shown above.
+<!-- **Optional** — Add one way to check that the story works, as shown above. -->
 
 ## 2. Put it on your board
 
-1. At the bottom of **Todo**, click the **+** beside **Add item**.
-2. Choose **Create new issue**. Each issue becomes a card.
-3. At the top, choose **your brainstorming repository**.
-4. Enter the title and the story. Click **Create**.
-5. Open your card. Can you see the full story?
+1. Click the **+** in the top-right corner of the **Todo** column.
+2. A text box will appear at the bottom of your screen.
+
+![Add an item](../assets/github-item-box.png)
+
+3. Start typing a short title for your user story.
+
+   `Create a property listing`
+
+4. A menu will appear. Click **Create a draft**.
+
+![Create a draft](../assets/github-item-menu.png)
+
+> ⚠️ Make sure you select **Create a draft**, the second option in the menu.
+
+5. Click the title of your newly created card.
+6. Add your full user story to the description.
+
+   > As a property owner, I want to create a property listing so that I can advertise my property.
+
+7. Click **Save**.
+
+> 💡 Repeat these steps for each of your user stories. Each story should have its own card.
+
+Give the card a short title. Put the full story in the description.
+
+![Example card for creating a listing with a short title, a user story and one check](../assets/story-card.png)
 
 <details>
 <summary>Can’t find your repository?</summary>
