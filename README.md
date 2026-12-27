@@ -25,7 +25,7 @@ Open a story to read the user's goal. Open a planning card to see its image. The
 ## Content
 
 | Exercise | Content|
-| --- | --- | ---: |
+| --- | --- |
 | [Set up your board](./setup/README.md) | Start Sprint 1 | 
 | [Write user stories](./user-stories/README.md) | Decide what to build first | 
 | [Plan your relationships](./relationships/README.md) | Use your homework to decide what connects | 
