@@ -18,24 +18,24 @@ In Section 9, you already wrote three stories. Start with one you still plan to 
 1. Click the **+** in the top-right corner of the **Todo** column.
 2. A text box will appear at the bottom of your screen.
 
-![Add an item](./assets/github-item-box.png)
+<!-- ![Add an item](./assets/github-item-box.png) -->
 
 3. Start typing a short title for your user story.
 
-   `Create a property listing`
+   `Create a listing`
 
 4. A menu will appear. Click **Create a draft**.
 
-![Create a draft](./assets/github-item-menu.png)
+![Create a draft](./assets/github-draft.png)
 
 > ⚠️ Make sure you select **Create a draft**, the second option in the menu.
 
-5. Click the title of your newly created card.
-6. Add your full user story to the description.
+1. Click the title of your newly created card.
+2. Add your full user story to the description.
 
    > As a property owner, I want to create a property listing so that I can advertise my property.
 
-7. Click **Save**.
+3. Click **Save**.
 
 > 💡 Repeat these steps for each of your user stories. Each story should have its own card.
 
@@ -51,7 +51,7 @@ Give the card a short title. Put the full story in the description.
 
 <!-- Instructor: Optional screenshot. Show the + menu with Create new issue highlighted in the Todo column. -->
 
-> 💡 Creating several stories? Select **Create more** before clicking **Create**.
+<!-- > 💡 Creating several stories? Select **Create more** before clicking **Create**. -->
 
 ## 3. Cover all four CRUD actions
 
