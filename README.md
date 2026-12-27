@@ -32,7 +32,7 @@ Open a story to read the user's goal. Open a planning card to see its image. The
 | [Draw your ERD](./draw-your-erd/README.md) | Use draw.io and add your diagram to GitHub | 
 | [Sketch four wireframes](./wireframes/README.md) | Use Excalidraw and add four images | 
 | [Submit for approval](./submit/README.md) | Check your board and share one link | 
-|
+
 
 Use **your project** for each step. Open House is our example.
 
