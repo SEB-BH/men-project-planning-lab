@@ -1,0 +1,195 @@
+{
+  "org": {
+    "friendlyName": "Modular Curriculum All Courses",
+    "name": "modular-curriculum-all-courses"
+  },
+  "repo": {
+    "friendlyName": "MEN Project Planning Lab",
+    "name": "men-project-planning-lab",
+    "type": "Lab",
+    "about": "Use your brainstorming homework to plan Sprint 1 and submit a GitHub Projects board for approval.",
+    "starterCode": "",
+    "solutionCode": "",
+    "deployedSite": ""
+  },
+  "courses": [
+    {
+      "name": "fallback",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Create a GitHub Projects board",
+          "learningObjective": "Create a board for your project and identify the goal for Sprint 1.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "User Stories",
+          "dirName": "user-stories",
+          "type": "Content",
+          "skill": "Build and order your backlog",
+          "learningObjective": "Turn your planned actions into user stories on your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Plan Your Relationships",
+          "dirName": "relationships",
+          "type": "Content",
+          "skill": "Decide what connects and how many",
+          "learningObjective": "Explain how two schemas are connected and choose a field to store that connection.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Draw Your ERD",
+          "dirName": "draw-your-erd",
+          "type": "Content",
+          "skill": "Draw and share a crow’s foot ERD",
+          "learningObjective": "Draw your schemas and relationships in draw.io and add the image to your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 20
+        },
+        {
+          "friendlyName": "Wireframes",
+          "dirName": "wireframes",
+          "type": "Content",
+          "skill": "Sketch four pages in Excalidraw",
+          "learningObjective": "Sketch four pages in Excalidraw and add them to your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 25
+        },
+        {
+          "friendlyName": "Submit for Approval",
+          "dirName": "submit",
+          "type": "Content",
+          "skill": "Check access and share your board",
+          "learningObjective": "Check your plan and share one board link for approval.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    },
+    {
+      "name": "seb",
+      "courseAcronym": "",
+      "courseFullName": "",
+      "logoUrl": "",
+      "microlessons": [
+        {
+          "friendlyName": "Setup",
+          "dirName": "setup",
+          "type": "Content",
+          "skill": "Create a GitHub Projects board",
+          "learningObjective": "Create a board for your project and identify the goal for Sprint 1.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        },
+        {
+          "friendlyName": "User Stories",
+          "dirName": "user-stories",
+          "type": "Content",
+          "skill": "Build and order your backlog",
+          "learningObjective": "Turn your planned actions into user stories on your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 15
+        },
+        {
+          "friendlyName": "Plan Your Relationships",
+          "dirName": "relationships",
+          "type": "Content",
+          "skill": "Decide what connects and how many",
+          "learningObjective": "Explain how two schemas are connected and choose a field to store that connection.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 10
+        },
+        {
+          "friendlyName": "Draw Your ERD",
+          "dirName": "draw-your-erd",
+          "type": "Content",
+          "skill": "Draw and share a crow’s foot ERD",
+          "learningObjective": "Draw your schemas and relationships in draw.io and add the image to your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 20
+        },
+        {
+          "friendlyName": "Wireframes",
+          "dirName": "wireframes",
+          "type": "Content",
+          "skill": "Sketch four pages in Excalidraw",
+          "learningObjective": "Sketch four pages in Excalidraw and add them to your board.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 25
+        },
+        {
+          "friendlyName": "Submit for Approval",
+          "dirName": "submit",
+          "type": "Content",
+          "skill": "Check access and share your board",
+          "learningObjective": "Check your plan and share one board link for approval.",
+          "videoUrl": "",
+          "videoLengthInMinutes": 0,
+          "estimatedDeliveryTimeInMinutes": 5
+        }
+      ],
+      "isHeaderShown": true,
+      "isHeaderModuleNavShown": true,
+      "isHeaderHomeNavShown": true,
+      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonVideoLinkShown": true,
+      "isHeaderNavSettingsShown": true,
+      "isFooterCopyrightShown": true,
+      "isFooterLessonNavShown": true,
+      "isStickyNavSettingShown": true,
+      "isStickyNavAllowed": true,
+      "isFixedNavAllowed": true,
+      "isStickyNavDefault": true,
+      "isStickyNavForcedDefault": false,
+      "isFixedNavForcedDefault": false,
+      "isDarkModeSettingShown": true,
+      "isDarkModeAllowed": true,
+      "isLightModeAllowed": true,
+      "isLightModeDefault": true,
+      "isLightModeForcedDefault": false,
+      "isDarkModeForcedDefault": false,
+      "isActivityTimeShown": true
+    }
+  ]
+}
