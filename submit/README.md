@@ -12,9 +12,8 @@
 ### Stories in Todo
 
 - [ ] I have a separate story for each CRUD action on my main model.
-- [ ] I included the actions for each special role, if my app has roles.
+- [ ] I included a story for each special role, if my app has roles.
 - [ ] I included at least one stretch story.
-- [ ] The stories I need for my Sprint 1 goal are at the top.
 
 ### Five images in Done
 
@@ -26,41 +25,91 @@
 
 Open each card. **The picture should appear inside it.** A link to an editor or a filename alone is not enough.
 
-## 2. Try one story from start to finish
+## 2. Give your instructors access
 
-> Fatima wants to change the price of her Seef apartment.
-
-- **Board** — Can you find the Edit story?
-- **ERD** — Which fields tell you the price and who can change it?
-- **Wireframe** — Where does Fatima click? Should Sara see the same button?
-
-Now try this with one of your stories. Fix any gaps you find.
-
-## 3. Give your instructors access
-
-If your project is private, open the **…** menu at the top right of your board.
+If your project is private, open the **…** menu at the top right of your board and make it public.
 
 ![GitHub project menu with the three dots highlighted](../assets/github-menu.png)
 
-1. Open **Settings → Manage access**.
+<!-- 1. Open **Settings → Manage access**.
 2. Under **Invite collaborators**, find your instructor’s GitHub username.
-3. Choose **Read** and click **Invite**. Repeat for the other reviewers.
+3. Choose **Read** and click **Invite**. Repeat for the other reviewers. -->
 
-**Check the repository too.** A private repository can hide the cards even when the board opens.
-
+<!-- **Check the repository too.** A private repository can hide the cards even when the board opens. -->
+<!-- 
 <details>
 <summary>My brainstorming repository is private.</summary>
 
 <p>Check whether your instructors already have access. If they need an invitation, go to the repository and open <strong>Settings → Collaborators → Add people</strong>. Search for each instructor and send the invitation. On a personal repository, collaborators can also edit the repository.</p>
-</details>
+</details> -->
 
 <!-- Instructor: Add your GitHub usernames and the submission link here. -->
 
-## 4. Submit your board
+## 3. Submit your board
 
-Close any open card. Return to the board, clear any filters and copy the URL from your browser. Submit **that one URL** where your instructors collect project plans.
+Copy the URL from your browser. Submit that one URL **[here](https://docs.google.com/spreadsheets/d/1MwBzn8pWjm6rORGzu4bbrapN7NonBupGMc2_eFD3HWM/edit?usp=sharing)**
 
-## During Sprint 1
+
+## Set Up Your Project Repository
+
+Get started on the project.  Assume you've been approved until an instructor specifically reaches out with clarification or other instructions.
+
+### 1. Clone your auth template
+
+You can use your own MEN Auth Template or the [instructor's version](https://github.com/SEB-PT-10/men-auth-template).
+
+Copy the repository's clone URL and run the following command, replacing `project-2` with your project name.
+
+```bash
+git clone https://github.com/SEB-PT-10/men-auth-template.git project-2
+```
+
+> 💡 Adding a name at the end of the command renames the folder as you clone it!
+
+### 2. Remove the existing Git history
+
+Navigate into your new project folder.
+
+```bash
+cd project-2
+```
+
+> ⚠️ Double-check that you're inside your new project folder before continuing.
+
+```bash
+rm -rf .git
+```
+
+### 3. Initialize a new Git repository
+
+Make sure `.env` is included in your `.gitignore` before committing.
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+```
+
+### 4. Connect your repository to GitHub
+
+1. Go to [GitHub](https://github.com/new).
+2. Create a new **public** repository with your project name.
+3. Leave the README, `.gitignore` and license options unchecked.
+4. Click **Create repository**.
+5. Under **Quick setup — if you've done this kind of thing before**, find the last set of commands titled **…or push an existing repository from the command line**.
+6. Copy those three commands and run them in your terminal.
+
+### 5. Submit your repository
+
+Refresh your GitHub repository page and confirm that your project files are visible.
+
+**[Submit your public GitHub repository link here](https://docs.google.com/spreadsheets/d/1MwBzn8pWjm6rORGzu4bbrapN7NonBupGMc2_eFD3HWM/edit?usp=sharing)**
+
+
+Happy coding! 🎉
+
+
+<!-- ## During Sprint 1
 
 | When | What to do |
 | --- | --- |
@@ -71,4 +120,4 @@ Close any open card. Return to the board, clear any filters and copy the URL fro
 
 Keep any unfinished ideas in your backlog. You can revisit them in **Sprint 2 after the course** if you choose.
 
-**[Back to the lab](../README.md)**
+**[Back to the lab](../README.md)** -->

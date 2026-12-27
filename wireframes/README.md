@@ -82,5 +82,3 @@ Capture **one page at a time**. Zoom in so you can read the button labels.
 Use your own model name in the last title.
 
 > **Check** — Point to the buttons that take you from the landing page to the index and then to a single item. Where would a signed-in user open your form?
-
-**[Next → Submit for approval](../submit/README.md)**
