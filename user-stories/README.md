@@ -41,13 +41,13 @@ In Section 9, you already wrote three stories. Start with one you still plan to 
 
 Give the card a short title. Put the full story in the description.
 
-![Example card for creating a listing with a short title, a user story and one check](../assets/story-card.png)
+<!-- ![Example card for creating a listing with a short title, a user story and one check](../assets/story-card.png) -->
 
-<details>
+<!-- <details>
 <summary>Can’t find your repository?</summary>
 
 <p>Open your brainstorming repository. Look under <strong>Settings → General → Features</strong> and check <strong>Issues</strong>. Return to your board and search for the repository by name.</p>
-</details>
+</details> -->
 
 <!-- Instructor: Optional screenshot. Show the + menu with Create new issue highlighted in the Todo column. -->
 
